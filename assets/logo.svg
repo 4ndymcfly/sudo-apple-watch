@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="A watch showing a terminal prompt and a check mark">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+  <path d="M88 58L96 14H160L168 58M88 198L96 242H160L168 198" fill="#2c3242" stroke="#3f4657" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="203" y="98" width="13" height="36" rx="6" fill="#3f4657"/>
+  <rect x="52" y="50" width="152" height="156" rx="44" fill="#14121f" stroke="url(#g)" stroke-width="8"/>
+  <path d="M82 92L98 106L82 120M108 121H132" fill="none" stroke="#e5e7eb" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 157L121 177L163 134" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
