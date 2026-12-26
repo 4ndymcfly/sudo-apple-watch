@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [Español](README.es.md)
+
 <img src="assets/logo.svg" width="120" alt="Logo: a watch with a terminal prompt">
 
 # sudo with your Apple Watch
